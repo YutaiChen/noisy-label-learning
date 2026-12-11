@@ -150,8 +150,6 @@ noisy-label-learning/
 └── .github/             # CI workflow and issue/PR templates
 ```
 
-## Credits and permissions
-
 ## My contribution
 
 I’m Yutai Chen, the team lead for the original noisy-label learning
