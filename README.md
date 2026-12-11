@@ -152,12 +152,15 @@ noisy-label-learning/
 
 ## Credits and permissions
 
-This is a **team project**. Original contributions were divided among noise
-estimation, robust classification, and data exploration, preprocessing,
-independent evaluation, auditing and integration (team leader). See
-[CONTRIBUTING.md](CONTRIBUTING.md). No individual student IDs are included.
+## My contribution
 
-No open-source license has been selected yet. Before making the repository public,
-confirm permission to distribute team code, coursework-derived aggregate findings
-and documentation, and agree on attribution and licensing with all contributors.
-Do not upload the original coursework archive, raw dataset, report, or submissions.
+I’m Yutai Chen, the team lead for the original noisy-label learning
+course project and the maintainer of this repository.
+
+I built the data preprocessing and independent evaluation pipeline.
+I checked that training and validation folds shared no groups, evaluated
+performance across classes and groups, and verified that the reproduced
+model matched all 2,320 predictions in our original test submission.
+
+My teammates developed the label-noise estimation and robust classification
+models. I integrated their work into the final pipeline.
