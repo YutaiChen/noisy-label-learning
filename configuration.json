@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "num_classes": 6,
+  "feature_columns": "x000-x159",
+  "task1": {"outer_group_folds": 5, "inner_group_folds": 4, "selected": "forward_structured", "l2": 0.005, "anchor_fraction": 0.22, "anchor_minimum": 40, "prior_count": 16, "proxy_repetitions": 30},
+  "task2": {"lda_threshold": 0.3, "lr_threshold": 0.4, "lr_C": 0.01, "lr_max_iter": 3000, "sample_weight_gamma": 1.0, "sample_weight_floor": 0.05, "lda_weight": 0.9, "lr_weight": 0.1, "covariance_epsilon": 0.000001},
+  "note": "Documented configuration; constants are implemented in task1.py, task2.py and preprocess.py."
+}

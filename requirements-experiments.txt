@@ -1,0 +1,5 @@
+-r requirements.txt
+# Needed for full baseline sweep (not for final ensemble).
+xgboost>=2.1,<4
+# Optional for the data-check notebook.
+ipykernel>=6,<8

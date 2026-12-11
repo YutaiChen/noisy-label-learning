@@ -1,0 +1,23 @@
+# Course / local data and per-sample outputs
+data/*
+!data/README.md
+outputs/
+train_noise_scores.csv
+test_predictions.csv
+**/dev_predictions.csv
+**/test_predictions_reproduced.csv
+# Local interpreter and editor files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+*.egg-info/
+build/
+dist/
